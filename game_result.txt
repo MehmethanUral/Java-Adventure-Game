@@ -1,0 +1,22 @@
+
+=== Game Results ===
+Player Name: Test-1
+Character: Wizard
+Money: 1085
+Player Health: 180
+Inventory: Sword / Heavy Armor
+=============================
+=== Game Results ===
+Player Name: Test-2
+Character: Wizard
+Money: 1010
+Player Health: 180
+Inventory: Wand / Heavy Armor
+=============================
+=== Game Results ===
+Player Name: test-1
+Character: Wizard
+Money: 0
+Player Health: 80
+Inventory: None / None
+=============================
